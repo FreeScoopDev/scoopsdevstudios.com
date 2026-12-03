@@ -3,3 +3,25 @@
 # security.txt, the standard place for a security contact.
 include:
   - .well-known
+
+# Every page shares one frame: _layouts/base.html with the head, header
+# and footer in _includes. Game details (names, App Store ids, theme
+# colour) live in _data/games.yml. `root` is the path from a page back
+# to the site root, so links stay page-relative.
+defaults:
+  - scope:
+      path: ""
+    values:
+      root: ""
+  - scope:
+      path: "viabelli"
+    values:
+      root: "../"
+      game: viabelli
+      theme: theme-belli
+  - scope:
+      path: "frontlinerush"
+    values:
+      root: "../"
+      game: frontlinerush
+      theme: theme-rush

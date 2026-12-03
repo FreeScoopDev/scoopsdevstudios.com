@@ -1,0 +1,19 @@
+# Paths in support/privacy are relative to the game's own folder.
+viabelli:
+  name: "Via Belli: Battles of History"
+  short: "Via Belli"
+  dir: "viabelli/"
+  app_id: "6825083594"
+  theme_color: "#F7EDD3"
+  support: "support.html"
+  privacy: "privacy-policy.html"
+  other: frontlinerush
+frontlinerush:
+  name: "Via Belli: Frontline Rush"
+  short: "Frontline Rush"
+  dir: "frontlinerush/"
+  app_id: "6830712051"
+  theme_color: "#232921"
+  support: "support.html"
+  privacy: "../privacy-policy.html#frontline-rush"
+  other: viabelli

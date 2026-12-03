@@ -1,0 +1,21 @@
+---
+---
+{%- assign game = site.data.games[page.game] -%}
+{%- assign root = page.root -%}
+{%- if root == "" %}{% assign home = "./" %}{% else %}{% assign home = root %}{% endif -%}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+{% include head.html %}
+</head>
+<body class="{{ layout.body_class }}{% if page.theme %} {{ page.theme }}{% endif %}">
+<a class="skip-link" href="#main">Skip to content</a>
+{% include header.html %}
+
+<main id="main" tabindex="-1" class="{{ layout.main_class }}">
+{{ content }}
+</main>
+
+{% include footer.html %}
+</body>
+</html>

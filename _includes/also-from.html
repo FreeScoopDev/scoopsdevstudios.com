@@ -1,0 +1,10 @@
+{%- comment -%} Rendered by _layouts/game.html, before base.html sets game/root/home. {%- endcomment -%}
+{%- assign this_game = site.data.games[page.game] -%}
+{%- assign other = site.data.games[this_game.other] -%}
+    <aside class="also-from" aria-labelledby="also-from-title">
+        <h2 id="also-from-title" class="eyebrow">Also from Scoops Dev</h2>
+        <p class="actions">
+            <a href="{{ page.root }}{{ other.dir }}">{{ other.short }}</a>
+            <a href="{{ page.root }}#apps">All apps</a>
+        </p>
+    </aside>
