@@ -1,0 +1,88 @@
+---
+layout: text
+title: "Press kit | Scoops Dev"
+description: "Press kit for Scoops Dev: fact sheets, descriptions and images for Via Belli: Battles of History and Via Belli: Frontline Rush, and a press contact."
+canonical: /press.html
+theme_color: "#22372F"
+og: true
+---
+{%- comment -%}
+Current version and first release date come from _data/releases/<game>.yml,
+so a new release updates this page by itself. Prices are the US App Store's.
+{%- endcomment -%}
+{%- assign vb = site.data.games.viabelli -%}
+{%- assign vb_releases = site.data.releases.viabelli.releases -%}
+{%- assign fr = site.data.games.frontlinerush -%}
+{%- assign fr_releases = site.data.releases.frontlinerush.releases -%}
+{%- assign vb_launch = vb_releases | last -%}
+{%- assign fr_launch = fr_releases | last -%}
+    <h1>Press kit</h1>
+    <p class="updated">Scoops Dev LLC · Vermont, USA</p>
+
+    <p>Scoops Dev is an independent software studio in Vermont. We make useful apps and games for iPhone and iPad, with no ads and no accounts beyond Apple's own.</p>
+    <p>Our games are Via Belli: Battles of History, a tower defense game built on real battles, and Via Belli: Frontline Rush, a one-thumb road shooter. Our games save your progress on your device.</p>
+
+    <h2 id="contact">Press contact</h2>
+    <p>Email <a href="mailto:joe@scoopsdevstudios.com?subject=Press%20inquiry">joe@scoopsdevstudios.com</a> for interviews, questions about the games or anything else.</p>
+
+    <h2 id="via-belli">Via Belli: Battles of History</h2>
+    <dl class="facts">
+        <dt>Name</dt><dd>{{ vb.name }}</dd>
+        <dt>In one line</dt><dd>Build towers, command heroes and hold the line. Every level takes its terrain and tactics from a real battle.</dd>
+        <dt>Genre</dt><dd>Historical tower defense</dd>
+        <dt>Price</dt><dd>Free, with an optional one-time purchase: the Additional WWII Battles pack</dd>
+        <dt>Platforms</dt><dd>iPhone and iPad, iOS 15 or later</dd>
+        <dt>Released</dt><dd>{{ vb_launch.date | date: "%B %-d, %Y" }}</dd>
+        <dt>Current version</dt><dd><a href="viabelli/whats-new.html">{{ vb_releases.first.version }}</a></dd>
+        <dt>Developer</dt><dd>Scoops Dev LLC</dd>
+        <dt>App Store</dt><dd><a href="https://apps.apple.com/app/id{{ vb.app_id }}">apps.apple.com/app/id{{ vb.app_id }}</a></dd>
+        <dt>Website</dt><dd><a href="viabelli/">scoopsdevstudios.com/viabelli/</a></dd>
+    </dl>
+
+    <h3 class="press-h">Short description</h3>
+    <p>Build towers, command heroes and hold the line on maps inspired by real battles. Play on iPhone or iPad.</p>
+
+    <h3 class="press-h">Long description</h3>
+    <p>Build towers along the enemy's road, lead a hero and your generals, and hold the line. Each level takes a real battle as its strategic template: the roads, the terrain and the pressure the defenders faced shape the puzzle. It is a game inspired by history, not a reenactment.</p>
+    <p>The free campaign runs through the Second World War, from the Maginot Line to Berlin, with free side battles that open as you win. Eight kinds of tower, two heroes, generals with skills of their own and four difficulties, up to Legendary. Win a battle, then play its map again in Last Stand, with waves that never stop. The optional Additional WWII Battles pack adds Guadalcanal, Arnhem, Stalingrad, Tobruk and Kohima, plus two more generals.</p>
+    <p>No accounts, no ads and no tracking. Progress is saved on the device, and achievements and leaderboards use Apple's Game Center.</p>
+
+    <h3 class="press-h">Images</h3>
+    <ul class="press-files">
+        <li><figure><a href="assets/apps/via-belli-battle.webp" download><img src="assets/apps/via-belli-battle.webp" alt="Via Belli gameplay showing towers defending Normandy’s coastal roads" width="1120" height="840" loading="lazy" decoding="async"></a><figcaption>Battle at Normandy · WebP, 1120 × 840</figcaption></figure></li>
+        <li><figure><a href="assets/apps/via-belli-campaign.webp" download><img src="assets/apps/via-belli-campaign.webp" alt="A campaign map of Western Europe with Berlin selected" width="1000" height="750" loading="lazy" decoding="async"></a><figcaption>Campaign map · WebP, 1000 × 750</figcaption></figure></li>
+    </ul>
+
+    <h2 id="frontline-rush">Via Belli: Frontline Rush</h2>
+    <dl class="facts">
+        <dt>Name</dt><dd>{{ fr.name }}</dd>
+        <dt>In one line</dt><dd>A one-thumb road shooter for iPhone. Drag to steer, grow your squad, and take on the boss at the end of the road.</dd>
+        <dt>Genre</dt><dd>Arcade road shooter</dd>
+        <dt>Price</dt><dd>$0.99 (US), a one-time purchase with everything included and no in-app purchases</dd>
+        <dt>Platforms</dt><dd>iPhone, iOS 15 or later</dd>
+        <dt>Released</dt><dd>{{ fr_launch.date | date: "%B %-d, %Y" }}</dd>
+        <dt>Current version</dt><dd><a href="frontlinerush/whats-new.html">{{ fr_releases.first.version }}</a></dd>
+        <dt>Developer</dt><dd>Scoops Dev LLC</dd>
+        <dt>App Store</dt><dd><a href="https://apps.apple.com/app/id{{ fr.app_id }}">apps.apple.com/app/id{{ fr.app_id }}</a></dd>
+        <dt>Website</dt><dd><a href="frontlinerush/">scoopsdevstudios.com/frontlinerush/</a></dd>
+    </dl>
+
+    <h3 class="press-h">Short description</h3>
+    <p>Steer your squad with one thumb, pick the better gates and take on the boss at the end of the road. Play offline on iPhone.</p>
+
+    <h3 class="press-h">Long description</h3>
+    <p>Lead the charge up the road. Pick the better gate, dodge the shells, grow your army and smash the boss at the end of every level. Levels are quick, it plays in portrait with one thumb, and it works offline.</p>
+    <p>Fight through seven regions, from the Countryside to the Beach, the Desert, the City, the Snow, the Jungle and the final Bridge. Each brings its own enemies and hazards and ends at a big boss. Defend levels turn it around: the road stops and you hold your base, wave after wave. After level 20 the Long March opens: one long run of new stages built from the campaign, with your squad and cards carried from stage to stage.</p>
+    <p>A one-time purchase for iPhone, with everything included. No ads, no accounts and no tracking. Progress stays on the device.</p>
+
+    <h3 class="press-h">Images</h3>
+    <ul class="press-files">
+        <li><figure><a href="assets/apps/frontline-rush.webp" download><img src="assets/apps/frontline-rush.webp" alt="Frontline Rush artwork with a squad, two gates and a tank on a country road" width="980" height="980" loading="lazy" decoding="async"></a><figcaption>Key art · WebP, 980 × 980</figcaption></figure></li>
+    </ul>
+
+    <h2 id="other-apps">Also from Scoops Dev</h2>
+    <p>The studio also makes two utility apps, each with its own website.</p>
+    <ul>
+        <li><a href="https://wockett.app">Wockett</a>: walks from your front door, step tracking and pet profiles.</li>
+        <li><a href="https://getplowr.app">PlowR</a>: routes, completed work and invoices for snow removal, lawn care and landscaping crews.</li>
+    </ul>

@@ -8,17 +8,15 @@
 #   question  the heading, plain text
 #   answer    HTML (<p>, <strong>, <ul>, <a>). HTML rather than Markdown
 #             so quotes and punctuation are published exactly as written.
-#   since     optional app version; shows a "New in <since>" marker.
-#             Frontline Rush has no changelog yet, so none is set.
+#   since     optional app version; shows a "New in <since>" marker that
+#             links to that version on whats-new.html. Set it only when
+#             the App Store release notes confirm the version.
 #   group     optional; not used on this page yet
 
 intro:
   - heading: "About the game"
     body: |
       <p>Frontline Rush is a one-thumb road shooter for iPhone. Drag to steer your squad up the road; it fires on its own. Pick the better gates, recruit specialists, dodge the marked hazards and beat the boss at the end of each level.</p>
-  - heading: "Contact support"
-    body: |
-      <p>Email <a href="mailto:joe@scoopsdevstudios.com">joe@scoopsdevstudios.com</a> and we will get back to you.</p>
 
 questions:
   - id: how-to-play
@@ -50,6 +48,12 @@ questions:
     question: "Does it work offline?"
     answer: |
       <p>Yes. You can play the whole game with no connection.</p>
+
+  - id: achievements
+    question: "How do achievements and leaderboards work?"
+    since: "1.1.0"
+    answer: |
+      <p>Frontline Rush has achievements and leaderboards for the Long March and your total stars, using Apple's Game Center. Sign in to Game Center in your iPhone's Settings to see them. Progress you made before signing in counts as soon as you do. In the game, open Settings and tap <strong>Game Center</strong>.</p>
 
   - id: accessibility
     question: "Is the game accessible?"

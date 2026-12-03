@@ -1,0 +1,89 @@
+{%- comment -%}
+Guided support for a game's support page, used by help-page.html. Topics
+come from _data/support/<game>.yml; answers from _data/help/<game>.yml.
+
+Without JavaScript this is a plain list: each topic with its answers and a
+pre-filled email link. The script adds a group of radio buttons above it
+and shows only the topic picked. It runs only in the browser: no
+requests, no storage, nothing sent anywhere.
+{%- endcomment -%}
+{%- assign guide_game = site.data.games[page.game] -%}
+{%- assign guide = site.data.support[page.game] -%}
+{%- assign guide_help = site.data.help[page.game].questions -%}
+{%- capture nl %}
+{% endcapture -%}
+    <section class="guide" aria-labelledby="guide-title" data-guide>
+    <h2 id="guide-title">Get help</h2>
+    <p>Pick what your question is about to see the answers that help most, then email us if you still need a hand.</p>
+    <fieldset class="guide-pick" data-guide-pick hidden>
+        <legend>What do you need help with?</legend>
+{%- for t in guide.topics %}
+        <label><input type="radio" name="guide-topic" value="help-{{ t.id }}"> {{ t.label }}</label>
+{%- endfor %}
+    </fieldset>
+    <p class="guide-status" data-guide-status aria-live="polite"></p>
+{%- for t in guide.topics %}
+    {%- capture body -%}
+{{ t.ask }}{{ nl }}{{ nl }}{{ nl }}{{ nl }}Game: {{ guide_game.short }}{{ nl }}Topic: {{ t.label }}{{ nl }}App version: {{ nl }}Device (for example, iPhone 15): {{ nl }}iOS version (Settings > General > About): {{ nl }}
+    {%- endcapture -%}
+    {%- capture subject %}{{ guide_game.short }} help: {{ t.label }}{% endcapture -%}
+    {%- assign subject = subject | cgi_escape | replace: "+", "%20" -%}
+    {%- assign body = body | cgi_escape | replace: "+", "%20" %}
+    <div class="guide-topic" id="help-{{ t.id }}" data-guide-topic>
+    <h3>{{ t.label }}</h3>
+{%- if t.faqs.size > 0 %}
+    <ul class="guide-answers">
+{%- for fid in t.faqs %}
+    {%- assign q = guide_help | where: "id", fid | first %}
+    {%- if q %}
+        <li>
+            <p class="guide-q"><a href="#{{ q.id }}">{{ q.question }}</a></p>
+            {{ q.answer | strip }}
+        </li>
+    {%- endif %}
+{%- endfor %}
+    </ul>
+{%- endif %}
+    <p class="guide-mail"><strong>Still need help?</strong> <a href="mailto:joe@scoopsdevstudios.com?subject={{ subject }}&amp;body={{ body }}" aria-label="Email support about: {{ t.label }}">Email support</a></p>
+    </div>
+{%- endfor %}
+    </section>
+<script>
+(function () {
+    var guide = document.querySelector("[data-guide]");
+    if (!guide) return;
+    var pick = guide.querySelector("[data-guide-pick]");
+    var status = guide.querySelector("[data-guide-status]");
+    var topics = guide.querySelectorAll("[data-guide-topic]");
+    var radios = pick.querySelectorAll("input");
+
+    function show(id, announce) {
+        var label = "";
+        Array.prototype.forEach.call(topics, function (el) {
+            el.hidden = el.id !== id;
+            if (el.id === id) label = el.querySelector("h3").textContent;
+        });
+        Array.prototype.forEach.call(radios, function (r) { r.checked = r.value === id; });
+        if (announce) status.textContent = label ? "Showing help for " + label + "." : "";
+    }
+
+    Array.prototype.forEach.call(radios, function (r) {
+        r.addEventListener("change", function () { show(r.value, true); });
+    });
+
+    // A link to support.html#help-<topic> opens with that topic picked.
+    function fromHash() {
+        var id = decodeURIComponent(location.hash.slice(1));
+        var el = id && document.getElementById(id);
+        if (el && el.hasAttribute("data-guide-topic")) {
+            show(id, false);
+            el.scrollIntoView();
+        }
+    }
+    window.addEventListener("hashchange", fromHash);
+
+    pick.hidden = false;
+    show("", false);
+    fromHash();
+})();
+</script>

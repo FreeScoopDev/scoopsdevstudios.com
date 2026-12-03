@@ -1,0 +1,45 @@
+# Guided support on frontlinerush/support.html, rendered by
+# _includes/support-guide.html. The reader picks a topic; the page shows
+# that topic's FAQ answers and an email link pre-filled for it.
+#
+# topics: in the order shown.
+#   id     stable kebab-case anchor (support.html#help-<id>); never rename
+#          one that has shipped
+#   label  what the reader picks, plain text; also the email's topic
+#   faqs   2 or 3 question ids from _data/help/frontlinerush.yml, most
+#          useful first (may be empty). An id that does not exist is skipped,
+#          so check the page after renaming a question.
+#   ask    the first line of the email, a prompt the reader answers
+#
+# The email also asks for the app version, device and iOS version.
+
+topics:
+  - id: purchase
+    label: "Buying or downloading the game"
+    faqs: [price, where-is-progress-saved]
+    ask: "What happened when you tried to buy or download the game:"
+
+  - id: progress
+    label: "Progress, levels or upgrades"
+    faqs: [where-is-progress-saved, unlock-levels, stars-and-coins]
+    ask: "What happened to your progress, and when:"
+
+  - id: game-center
+    label: "Game Center, achievements or leaderboards"
+    faqs: [achievements]
+    ask: "What you expected to see in Game Center, and what you see:"
+
+  - id: playing
+    label: "How to play"
+    faqs: [how-to-play, stars-and-coins]
+    ask: "Your question about the game:"
+
+  - id: bug
+    label: "Something isn't working"
+    faqs: [report-a-bug, offline]
+    ask: "What happened, which level you were playing, and what you expected:"
+
+  - id: other
+    label: "Something else"
+    faqs: []
+    ask: "Your question:"
