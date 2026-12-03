@@ -1,0 +1,72 @@
+# Frontline Rush support page (frontlinerush/support.html), rendered by
+# _includes/help-page.html. Edit help here, not in the page.
+#
+# intro / outro: blocks shown before and after the questions.
+# questions: one entry per question, in page order.
+#   id        stable kebab-case anchor (support.html#<id>); never rename
+#             one that has shipped, since links point at it
+#   question  the heading, plain text
+#   answer    HTML (<p>, <strong>, <ul>, <a>). HTML rather than Markdown
+#             so quotes and punctuation are published exactly as written.
+#   since     optional app version; shows a "New in <since>" marker.
+#             Frontline Rush has no changelog yet, so none is set.
+#   group     optional; not used on this page yet
+
+intro:
+  - heading: "About the game"
+    body: |
+      <p>Frontline Rush is a one-thumb road shooter for iPhone. Drag to steer your squad up the road; it fires on its own. Pick the better gates, recruit specialists, dodge the marked hazards and beat the boss at the end of each level.</p>
+  - heading: "Contact support"
+    body: |
+      <p>Email <a href="mailto:joe@scoopsdevstudios.com">joe@scoopsdevstudios.com</a> and we will get back to you.</p>
+
+questions:
+  - id: how-to-play
+    question: "How do I play?"
+    answer: |
+      <p>Tap Play, choose a level and tap Play on its briefing. Drag a finger left and right to steer. Walk through the gates you want and keep out of anything marked red. In Settings, <strong>How to play</strong> explains the rules, and <strong>Replay tips</strong> shows the first-time tips again.</p>
+
+  - id: unlock-levels
+    question: "How do I unlock more levels?"
+    answer: |
+      <p>Each level unlocks when you win the one before it. The Long March opens once you win level 20.</p>
+
+  - id: stars-and-coins
+    question: "How do stars and coins work?"
+    answer: |
+      <p>A win earns one to three stars, depending on how much of your squad is still standing at the end. Every level pays coins, even a loss. Spend them in <strong>Upgrades</strong> on permanent upgrades for each class and on guns for your base.</p>
+
+  - id: price
+    question: "What does it cost?"
+    answer: |
+      <p>Frontline Rush is a one-time purchase on the App Store, and everything in the game is included. There are no in-app purchases, no ads and no subscriptions. The App Store shows the price in your currency.</p>
+
+  - id: where-is-progress-saved
+    question: "Where is my progress saved?"
+    answer: |
+      <p>On your device only. Frontline Rush has no accounts and no cloud save, so deleting the app deletes your progress. <strong>Reset progress</strong> in Settings starts over; it asks twice first.</p>
+
+  - id: offline
+    question: "Does it work offline?"
+    answer: |
+      <p>Yes. You can play the whole game with no connection.</p>
+
+  - id: accessibility
+    question: "Is the game accessible?"
+    answer: |
+      <p>Settings has a Reduce Motion switch, which starts on when your iPhone's own Reduce Motion is on, and switches for sound, music and haptics. Gates show good or bad by their shape and sign as well as their colour, and buttons have VoiceOver labels.</p>
+
+  - id: report-a-bug
+    question: "How do I report a bug?"
+    answer: |
+      <p>Email us and include:</p>
+      <ul>
+          <li>your device (for example, iPhone 15)</li>
+          <li>your iOS version</li>
+          <li>the level, what happened, and what you expected</li>
+      </ul>
+
+outro:
+  - heading: "Privacy"
+    body: |
+      <p>Frontline Rush collects no personal data. <a href="../privacy-policy.html#frontline-rush">Read the privacy policy.</a></p>

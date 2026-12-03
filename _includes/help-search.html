@@ -1,0 +1,67 @@
+{%- comment -%}
+Search for a support page's questions, used by help-page.html. Filters the
+[data-faq-item] blocks in the page as you type. It runs only in the
+browser: no requests, no storage, nothing sent anywhere. Without
+JavaScript the field stays hidden and every question shows.
+{%- endcomment -%}
+{%- assign search_game = site.data.games[page.game] -%}
+    <div class="faq-search" data-faq-search hidden>
+    <label for="faq-search-input">Search help</label>
+    <input type="search" id="faq-search-input" autocomplete="off" spellcheck="false" aria-describedby="faq-search-status">
+    <p id="faq-search-status" class="faq-search-status" aria-live="polite"></p>
+    <p class="faq-search-empty" hidden>No matches. <a href="mailto:joe@scoopsdevstudios.com?subject={{ search_game.short | append: ' help' | cgi_escape | replace: '+', '%20' }}">Email support</a></p>
+    </div>
+<script>
+(function () {
+    var box = document.querySelector("[data-faq-search]");
+    if (!box) return;
+    var input = box.querySelector("input");
+    var status = box.querySelector(".faq-search-status");
+    var empty = box.querySelector(".faq-search-empty");
+    var items = null;
+
+    // Read the questions on first use: this script sits above them in the page.
+    function collect() {
+        return Array.prototype.map.call(document.querySelectorAll("[data-faq-item]"), function (el) {
+            var q = el.querySelector(".faq-q a");
+            var a = el.querySelector(".faq-a");
+            return { el: el, text: fold((q ? q.textContent : "") + " " + (a ? a.textContent : "")) };
+        });
+    }
+
+    function fold(s) {
+        s = s.toLowerCase();
+        if (s.normalize) s = s.normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+        return s.replace(/[\u2018\u2019]/g, "'").replace(/[\u201c\u201d]/g, '"').replace(/\s+/g, " ");
+    }
+
+    function run() {
+        var words = fold(input.value).trim().split(" ").filter(Boolean);
+        var shown = 0;
+        if (!items) items = collect();
+        items.forEach(function (item) {
+            var match = words.every(function (w) { return item.text.indexOf(w) !== -1; });
+            item.el.hidden = !match;
+            if (match) shown++;
+        });
+        empty.hidden = !(words.length && shown === 0);
+        status.textContent = !words.length ? "" :
+            shown === 1 ? "1 question matches." :
+            shown + " questions match.";
+    }
+
+    function revealTarget() {
+        var id = decodeURIComponent(location.hash.slice(1));
+        var target = id && document.getElementById(id);
+        if (target && target.closest("[data-faq-item]") && target.closest("[hidden]")) {
+            input.value = "";
+            run();
+            target.scrollIntoView();
+        }
+    }
+
+    input.addEventListener("input", run);
+    window.addEventListener("hashchange", revealTarget);
+    box.hidden = false;
+})();
+</script>
