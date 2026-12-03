@@ -1,0 +1,11 @@
+{%- if game -%}
+{%- assign support = game.support -%}
+{%- assign privacy = game.privacy -%}
+{%- else -%}
+{%- assign support = home | append: "#support" -%}
+{%- assign privacy = root | append: "privacy-policy.html" -%}
+{%- endif -%}
+<footer>
+    <p><a href="{{ support }}">Support</a> · <a href="{{ privacy }}">Privacy</a> · <a href="{{ home }}#apps">All apps</a></p>
+    <p>© 2026 Scoops Dev LLC · Vermont, USA</p>
+</footer>

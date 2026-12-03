@@ -107,8 +107,7 @@ a:hover { text-decoration-thickness: 2px; }
 .shell { width: min(100% - 3rem, 72rem); margin-inline: auto; }
 
 .site-header { border-bottom: 1px solid var(--line); }
-.header-inner,
-.site-footer .shell {
+.header-inner {
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -284,6 +283,7 @@ a:hover { text-decoration-thickness: 2px; }
     align-items: center;
 }
 .game-hero h1 { font-size: clamp(2.7rem, 6.8vw, 6.25rem); letter-spacing: -.055em; line-height: 1; }
+.game-hero h1 .series { display: block; margin-bottom: .2em; font-size: .42em; letter-spacing: -.02em; }
 .game-hero .eyebrow { color: var(--link); margin-bottom: .65rem; }
 .game-deck { margin: 1rem 0 1.5rem; max-width: 39ch; color: var(--ink-soft); font-size: 1.15rem; }
 .game-cover {
@@ -316,6 +316,19 @@ a:hover { text-decoration-thickness: 2px; }
 .game-content .app h3 { font-size: 1.25rem; margin-bottom: .4rem; }
 .game-content .app p { color: var(--ink-soft); }
 .game-content .apps + .lead { margin-top: 1rem; }
+/* Five cards: three over two at desktop, two-two-one (last full width) on tablets. */
+.game-content .apps-five { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+.apps-five .app { grid-column: span 2; }
+.apps-five .app:nth-child(n+4) { grid-column: span 3; }
+.also-from {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: .5rem 1.5rem;
+    border-top: 1px solid var(--line);
+    padding-block: 1.25rem 2.5rem;
+}
+.also-from h2 { font-family: var(--body); color: var(--muted); }
 .campaign-layout { display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: 1.25rem 2rem; }
 .campaign-layout figure { margin: 0; }
 .campaign-layout img { width: 100%; height: auto; border: 1px solid var(--line); border-radius: .7rem; }
@@ -325,7 +338,6 @@ a:hover { text-decoration-thickness: 2px; }
 
 footer { text-align: center; padding: 2rem 1rem; border-top: 1px solid var(--line); color: var(--muted); font-size: .875rem; }
 footer p + p { margin-top: .5rem; }
-.site-footer { padding: .25rem 0; text-align: left; }
 
 .text-page:not(.theme-belli):not(.theme-rush) {
     background-image: linear-gradient(to bottom, transparent 55%, var(--ground)), url("topo.svg");
@@ -347,11 +359,14 @@ footer p + p { margin-top: .5rem; }
     .studio-art { min-height: 12.5rem; }
     .game-hero, .campaign-layout { grid-template-columns: 1fr; }
     .game-cover { max-width: 38rem; }
+    .game-content .apps-five { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .apps-five .app, .apps-five .app:nth-child(n+4) { grid-column: auto; }
+    .apps-five .app:last-child { grid-column: 1 / -1; }
 }
 
 @media (max-width: 38rem) {
     .shell, .doc { width: calc(100% - 2rem); }
-    .studio-hero, .portfolio-grid, .studio-info { grid-template-columns: 1fr; }
+    .studio-hero, .portfolio-grid, .studio-info, .game-content .apps-five { grid-template-columns: 1fr; }
     .studio-art { display: none; }
     .site-header nav { gap: .25rem .85rem; }
     .product-screen { border-radius: 1rem; }
