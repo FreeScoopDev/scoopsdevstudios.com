@@ -6,6 +6,6 @@
 {%- assign privacy = root | append: "privacy-policy.html" -%}
 {%- endif -%}
 <footer>
-    <p><a href="{{ support }}">Support</a> · <a href="{{ privacy }}">Privacy</a> · <a href="{{ home }}#apps">All apps</a></p>
+    <p>{% if game %}<a href="{{ game.whats_new }}">What's new</a> · {% endif %}<a href="{{ support }}">Support</a> · <a href="{{ privacy }}">Privacy</a> · <a href="{{ root }}press.html">Press</a> · <a href="{{ home }}#apps">All apps</a></p>
     <p>© 2026 Scoops Dev LLC · Vermont, USA</p>
 </footer>

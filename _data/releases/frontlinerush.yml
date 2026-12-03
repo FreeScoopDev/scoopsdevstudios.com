@@ -1,0 +1,43 @@
+# Frontline Rush's What's new page (frontlinerush/whats-new.html),
+# rendered by _includes/whats-new.html. Edit release notes here, not in
+# the page.
+#
+# To add a release: once the version is LIVE on the App Store (never
+# before), add an entry at the TOP of `releases`, newest first:
+#   version   the version as the App Store shows it, quoted ("1.2.0").
+#             The page anchor is made from it: "1.2.0" -> whats-new.html#v1-2-0
+#   date      the day it went live on the App Store, "YYYY-MM-DD", quoted
+#   headline  one short line for players, no full stop
+#   notes     2 to 6 plain bullets for players: what changed for them,
+#             not how it was built. Plain text, no HTML.
+# Then, on the support page, set `since` in _data/help/frontlinerush.yml
+# for any question the release adds, so its "New in" marker links here.
+
+releases:
+  - version: "1.1.0"
+    date: "2026-12-03"
+    headline: "Game Center"
+    notes:
+      - "21 achievements, from your first win to a perfect record."
+      - "Leaderboards for the Long March and for your total stars."
+      - "Progress you have already made counts as soon as you sign in to Game Center."
+      - "See your achievements from Settings > Game Center."
+
+  - version: "1.0.1"
+    date: "2026-12-02"
+    headline: "Training mode and easier-to-see bullets"
+    notes:
+      - "A new training run teaches steering, gates and firing. Play it from the level list or from How to play."
+      - "The first time you meet a new enemy or hazard, the run pauses on a card that points it out."
+      - "Your squad's bullets are bigger and easier to see, with tracers and a puff where they hit."
+      - "The level list has a Back button to the title screen, and lists scroll wherever you drag."
+
+  - version: "1.0"
+    date: "2026-11-25"
+    headline: "Frontline Rush is out"
+    notes:
+      - "A one-thumb road shooter: steer your squad, pick the better gates and beat the boss at the end of the road."
+      - "Seven regions, from the Countryside to the Bridge, with defend levels where you hold your base."
+      - "The Long March opens after level 20."
+      - "Cards, supply drops, stars, coins and permanent upgrades."
+      - "One price with everything included: no ads, no in-app purchases, and it plays offline."

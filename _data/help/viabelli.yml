@@ -8,8 +8,9 @@
 #   question  the heading, plain text
 #   answer    HTML (<p>, <strong>, <ul>, <a>). HTML rather than Markdown
 #             so quotes and punctuation are published exactly as written.
-#   since     optional app version; shows a "New in <since>" marker.
-#             Set it only when the game's CHANGELOG confirms the version.
+#   since     optional app version; shows a "New in <since>" marker that
+#             links to that version on whats-new.html (so it must match
+#             a version in _data/releases/viabelli.yml). Set it only when the game's CHANGELOG confirms the version.
 #   group     optional; not used on this page yet
 #
 # Do not write how many battles the game has.
@@ -18,9 +19,6 @@ intro:
   - heading: "About the game"
     body: |
       <p>Via Belli is a tower defense game set in historical battles. You build towers along the enemy's road, command a hero and your generals and try to hold the line, earning stars as you win.</p>
-  - heading: "Contact support"
-    body: |
-      <p>Email <a href="mailto:joe@scoopsdevstudios.com">joe@scoopsdevstudios.com</a> and we will get back to you.</p>
 
 questions:
   - id: where-is-progress-saved

@@ -1,0 +1,70 @@
+# Via Belli's What's new page (viabelli/whats-new.html), rendered by
+# _includes/whats-new.html. Edit release notes here, not in the page.
+#
+# To add a release: once the version is LIVE on the App Store (never
+# before), add an entry at the TOP of `releases`, newest first:
+#   version   the version as the App Store shows it, quoted ("1.8").
+#             The page anchor is made from it: "1.8" -> whats-new.html#v1-8
+#   date      the day it went live on the App Store, "YYYY-MM-DD", quoted
+#   headline  one short line for players, no full stop
+#   notes     2 to 6 plain bullets for players: what changed for them,
+#             not how it was built. Plain text, no HTML.
+# Then, on the support page, set `since` in _data/help/viabelli.yml for
+# any question the release adds, so its "New in" marker links here.
+#
+# Do not write how many battles or levels the game has. Do not list a
+# version that did not reach the App Store (1.1, 1.3 and 1.5 never did).
+
+releases:
+  - version: "1.7"
+    date: "2026-12-01"
+    headline: "Legendary difficulty, a second hero and two new free battles"
+    notes:
+      - "Legendary, a fourth difficulty, opens on a battle once you have won it on Elite: tougher enemies, more XP and a laurel on the battle's pin."
+      - "A second hero, Captain Tyler Phorlips: a marksman who stays back and marks the toughest enemy so every gun hits it harder. Win Berlin and the battles before it to recruit him."
+      - "Two new free side battles: First El Alamein, 1942, and Milne Bay, 1942."
+      - "Restart or leave a battle from the pause menu, with nothing recorded."
+      - "The campaign maps now read like an atlas, with forests, deserts, mountain ranges and wartime cities."
+      - "Three new Game Center achievements, including Sharpshooter."
+
+  - version: "1.6"
+    date: "2026-11-17"
+    headline: "Last Stand and a new campaign map"
+    notes:
+      - "Last Stand: once you have won a battle, play its map again with waves that never stop. Climb the ranks and unlock HQ banners."
+      - "Each map has its own Last Stand leaderboard in Game Center, and there are seven new achievements."
+      - "A new free side battle: Dunkirk, 1940. It opens once you have won the Maginot Line."
+      - "The campaign is now an illustrated map of each theatre, with every battle's pin on its real place."
+      - "The Field Guide pictures for the pack battles are free for everyone."
+      - "If your saved progress can't be used, the title screen now tells you, and the old file is kept."
+
+  - version: "1.4"
+    date: "2026-11-04"
+    headline: "The Additional WWII Battles pack"
+    notes:
+      - "The optional Additional WWII Battles pack, a one-time purchase, unlocks Guadalcanal, Arnhem, Stalingrad, Tobruk and Kohima, and two more generals."
+      - "Two new battles in the pack: Tobruk in the desert, with a dust storm that cuts how far your guns see, and the hilltop siege of Kohima."
+      - "The generals and the hero have new names: General Sully \"Tiempo\" Sullivan, General Stieghin Delaney and Captain Sieve Currie."
+      - "The hero, Rally and call-in buttons moved to a column on the right edge, so the towers have more room."
+      - "On notched iPhones, the briefing and campaign cards no longer hang off the bottom of the screen."
+
+  - version: "1.2"
+    date: "2026-10-29"
+    headline: "The Field Guide, painted art and new battles after Berlin"
+    notes:
+      - "New battles open after Berlin: Guadalcanal, Arnhem and Stalingrad."
+      - "The Field Guide: explore an illustrated picture of each battle's history from its briefing, and earn an achievement for each one you finish."
+      - "A new painted look for the towers, enemies, HQ and buttons, and a new theme song."
+      - "New battlefield twists on Veteran and Elite, such as blocked build spots and bombing raids on Berlin."
+      - "Hold a tower's tile to see what it does before you build it."
+      - "Locked battles now say which battle opens them, and the campaign scrolls sideways."
+
+  - version: "1.0"
+    date: "2026-10-28"
+    headline: "Via Belli is out"
+    notes:
+      - "Tower defense on maps built from real WWII battles, from the Maginot Line to Berlin."
+      - "Eight kinds of tower, a hero in the field and generals with skills of their own."
+      - "Recruit, Veteran and Elite difficulties, with battlefield conditions that change from run to run."
+      - "Game Center achievements and a stars leaderboard."
+      - "No ads and no accounts. Your progress stays on your device."

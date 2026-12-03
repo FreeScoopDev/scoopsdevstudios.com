@@ -1,0 +1,29 @@
+{%- comment -%}
+A game's What's new page, built from _data/releases/<game>.yml (see the
+comment at the top of those files), newest first, one anchor per version:
+"1.7" -> #v1-7. Rendered inside the page body, before base.html sets
+game/root/home, so it reads page.game itself. help-page.html links its
+"New in" markers to these anchors with the same rule.
+{%- endcomment -%}
+{%- assign this_game = site.data.games[page.game] -%}
+{%- assign releases = site.data.releases[page.game].releases -%}
+{%- assign latest = releases | first -%}
+    <h1>What's new</h1>
+    <p class="updated">{{ this_game.name }} · Version {{ latest.version }}</p>
+    <p>Every update to {{ this_game.short }} on the App Store, newest first. Updates are free: turn on automatic updates, or open the game's page in the App Store and tap Update.</p>
+    <p class="actions release-actions">
+        <a class="button" href="https://apps.apple.com/app/id{{ this_game.app_id }}">Download on the App Store</a>
+        <a href="support.html">Support and FAQ</a>
+    </p>
+{% for r in releases %}
+    {%- assign anchor = r.version | prepend: "v" | replace: ".", "-" %}
+    <section class="release" aria-labelledby="{{ anchor }}">
+    <h2 id="{{ anchor }}"><a href="#{{ anchor }}">Version {{ r.version }}</a></h2>
+    <p class="release-meta"><time datetime="{{ r.date }}">{{ r.date | date: "%B %-d, %Y" }}</time> · {{ r.headline }}</p>
+    <ul>
+{%- for note in r.notes %}
+        <li>{{ note | escape }}</li>
+{%- endfor %}
+    </ul>
+    </section>
+{%- endfor %}

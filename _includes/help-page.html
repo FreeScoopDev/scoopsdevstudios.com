@@ -12,12 +12,13 @@ sets game/root/home, so it reads page.game itself.
     <h2>{{ block.heading }}</h2>
     {{ block.body | strip }}
 {% endfor %}
+{% include support-guide.html %}
 {% include help-search.html %}
     <div class="faq" data-faq>
 {%- for q in help.questions %}
     {%- assign subject = subject_prefix | append: q.question | cgi_escape | replace: "+", "%20" %}
     <section class="faq-item" data-faq-item>
-    <h2 id="{{ q.id }}" class="faq-q"><a href="#{{ q.id }}">{{ q.question }}</a>{% if q.since %} <span class="faq-new">New in {{ q.since }}</span>{% endif %}</h2>
+    <h2 id="{{ q.id }}" class="faq-q"><a href="#{{ q.id }}">{{ q.question }}</a>{% if q.since %} <a class="faq-new" href="whats-new.html#{{ q.since | prepend: 'v' | replace: '.', '-' }}">New in {{ q.since }}</a>{% endif %}</h2>
     <div class="faq-a">
     {{ q.answer | strip }}
     </div>
