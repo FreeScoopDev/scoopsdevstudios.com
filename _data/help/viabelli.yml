@@ -42,7 +42,7 @@ questions:
     question: "How do I unlock Captain Tyler Phorlips?"
     since: "1.7"
     answer: |
-      <p>Win Berlin and every battle before it, on any difficulty. From then on the briefing lets you choose him or Captain Sieve Currie for each battle. Until then his portrait is greyed in the briefing; tap it to see what opens him.</p>
+      <p>Win Berlin and every battle before it, on any difficulty. From then on the briefing lets you choose him or Captain Sieve Currie for each battle. Until then his portrait is grayed in the briefing; tap it to see what opens him.</p>
 
   - id: last-stand
     question: "What is Last Stand?"
