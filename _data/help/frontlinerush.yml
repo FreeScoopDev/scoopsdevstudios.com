@@ -58,7 +58,7 @@ questions:
   - id: accessibility
     question: "Is the game accessible?"
     answer: |
-      <p>Settings has a Reduce Motion switch, which starts on when your iPhone's own Reduce Motion is on, and switches for sound, music and haptics. Gates show good or bad by their shape and sign as well as their colour, and buttons have VoiceOver labels.</p>
+      <p>Settings has a Reduce Motion switch, which starts on when your iPhone's own Reduce Motion is on, and switches for sound, music and haptics. Gates show good or bad by their shape and sign as well as their color, and buttons have VoiceOver labels.</p>
 
   - id: report-a-bug
     question: "How do I report a bug?"

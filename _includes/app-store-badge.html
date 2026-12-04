@@ -1,0 +1,8 @@
+{%- comment -%}
+Apple's "Download on the App Store" badge (black, US English), unmodified,
+from Apple's marketing tools. Apple's rules: never smaller than 40px tall,
+clear space of a quarter of its height around it, no changes to the art.
+Pass id (the App Store app id) and up ("" from the site root, "../" from a
+game folder). The link stays a bare App Store link: no campaign parameters.
+{%- endcomment -%}
+<a class="store-badge" href="https://apps.apple.com/app/id{{ include.id }}"><img src="{{ include.up }}assets/app-store-badge.svg" alt="Download on the App Store" width="120" height="40"></a>

@@ -12,7 +12,7 @@ game/root/home, so it reads page.game itself. help-page.html links its
     <p class="updated">{{ this_game.name }} · Version {{ latest.version }}</p>
     <p>Every update to {{ this_game.short }} on the App Store, newest first. Updates are free: turn on automatic updates, or open the game's page in the App Store and tap Update.</p>
     <p class="actions release-actions">
-        <a class="button" href="https://apps.apple.com/app/id{{ this_game.app_id }}">Download on the App Store</a>
+        {% include app-store-badge.html id=this_game.app_id up="../" %}
         <a href="support.html">Support and FAQ</a>
     </p>
 {% for r in releases %}

@@ -35,7 +35,7 @@ so a new release updates this page by itself. Prices are the US App Store's.
         <dt>Released</dt><dd>{{ vb_launch.date | date: "%B %-d, %Y" }}</dd>
         <dt>Current version</dt><dd><a href="viabelli/whats-new.html">{{ vb_releases.first.version }}</a></dd>
         <dt>Developer</dt><dd>Scoops Dev LLC</dd>
-        <dt>App Store</dt><dd><a href="https://apps.apple.com/app/id{{ vb.app_id }}">apps.apple.com/app/id{{ vb.app_id }}</a></dd>
+        <dt>App Store</dt><dd>{% include app-store-badge.html id=vb.app_id up="" %}<a href="https://apps.apple.com/app/id{{ vb.app_id }}">apps.apple.com/app/id{{ vb.app_id }}</a></dd>
         <dt>Website</dt><dd><a href="viabelli/">scoopsdevstudios.com/viabelli/</a></dd>
     </dl>
 
@@ -64,7 +64,7 @@ so a new release updates this page by itself. Prices are the US App Store's.
         <dt>Released</dt><dd>{{ fr_launch.date | date: "%B %-d, %Y" }}</dd>
         <dt>Current version</dt><dd><a href="frontlinerush/whats-new.html">{{ fr_releases.first.version }}</a></dd>
         <dt>Developer</dt><dd>Scoops Dev LLC</dd>
-        <dt>App Store</dt><dd><a href="https://apps.apple.com/app/id{{ fr.app_id }}">apps.apple.com/app/id{{ fr.app_id }}</a></dd>
+        <dt>App Store</dt><dd>{% include app-store-badge.html id=fr.app_id up="" %}<a href="https://apps.apple.com/app/id{{ fr.app_id }}">apps.apple.com/app/id{{ fr.app_id }}</a></dd>
         <dt>Website</dt><dd><a href="frontlinerush/">scoopsdevstudios.com/frontlinerush/</a></dd>
     </dl>
 

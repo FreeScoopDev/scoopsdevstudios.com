@@ -6,7 +6,7 @@ include:
 
 # Every page shares one frame: _layouts/base.html with the head, header
 # and footer in _includes. Game details (names, App Store ids, theme
-# colour) live in _data/games.yml. `root` is the path from a page back
+# color) live in _data/games.yml. `root` is the path from a page back
 # to the site root, so links stay page-relative.
 defaults:
   - scope:

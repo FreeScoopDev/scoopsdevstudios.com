@@ -161,6 +161,14 @@ a:hover { text-decoration-thickness: 2px; }
 }
 .button:hover { text-decoration: underline; }
 .actions { display: flex; align-items: center; flex-wrap: wrap; gap: .75rem 1rem; }
+/* Apple's App Store badge (_includes/app-store-badge.html): unmodified art,
+   at least 40px tall, clear space of a quarter of its height on every side. */
+.store-badge { display: inline-block; flex: none; line-height: 0; }
+.store-badge img { width: auto; height: 2.75rem; }
+.game-hero .store-badge img { height: 3rem; }
+.actions .store-badge { margin-block: .75rem; }
+.facts .store-badge { margin: .75rem 0; }
+.facts .store-badge + a { display: block; }
 
 .studio-hero {
     display: grid;
@@ -399,6 +407,7 @@ a.faq-new:hover, a.faq-new:focus-visible { text-decoration: underline; }
 .guide-answers li + li { margin-top: .9rem; }
 .doc .guide-q { font-weight: 700; color: var(--ink); }
 .doc .guide-mail { margin-top: 1rem; }
+.doc .guide-promise { margin-top: 1rem; color: var(--ink-soft); }
 
 /* What's new: _includes/whats-new.html */
 .release-actions { margin-top: 1rem; }
