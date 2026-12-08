@@ -30,7 +30,7 @@ questions:
     question: "How do I unlock the free side battles?"
     since: "1.6"
     answer: |
-      <p>Each one opens when you win a battle in the main campaign. Dunkirk opens after the Maginot Line and is on the Western Europe map. First El Alamein opens after Malta and is on the Mediterranean map. Milne Bay opens after Normandy and is on the Pacific map. <strong>Next</strong> after a battle keeps following the main campaign, so look for them on the campaign map.</p>
+      <p>Each one opens when you win a battle in the main campaign. Dunkirk opens after the Maginot Line and is on the Western Europe map. Moscow and First El Alamein open after Malta: Moscow is on the Eastern Front map and First El Alamein on the Mediterranean map. Milne Bay opens after Normandy and is on the Pacific map. <strong>Next battle</strong> after a win keeps following the main campaign, so look for them on the campaign map.</p>
 
   - id: unlock-legendary
     question: "How do I unlock Legendary?"
@@ -85,7 +85,7 @@ questions:
   - id: accessibility
     question: "Is the game accessible?"
     answer: |
-      <p>Settings has a Reduce Motion switch, which starts on when iOS's own Reduce Motion is on. Buttons in the game have VoiceOver labels.</p>
+      <p>Settings has a Reduce Motion switch, which starts on when iOS's own Reduce Motion is on. With it on, the campaign maps hold still: no shimmering sea, drifting cloud shadows or bobbing boats. Buttons in the game have VoiceOver labels.</p>
 
   - id: report-a-bug
     question: "How do I report a bug?"
