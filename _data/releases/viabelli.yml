@@ -16,6 +16,14 @@
 # version that did not reach the App Store (1.1, 1.3 and 1.5 never did).
 
 releases:
+  - version: "1.8"
+    date: "2026-12-08"
+    headline: "A new free battle, Moscow, and campaign maps that move"
+    notes:
+      - "A new free side battle: Moscow, 1941. It opens once you have won Malta, on the Eastern Front map, and its stars count on the leaderboard."
+      - "The campaign maps come alive, quietly: the sea shimmers, soft cloud shadows drift across each map and the little boats bob on the water."
+      - "With Reduce Motion on, the maps hold still."
+
   - version: "1.7"
     date: "2026-12-01"
     headline: "Legendary difficulty, a second hero and two new free battles"
