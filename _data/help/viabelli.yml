@@ -36,7 +36,7 @@ questions:
     question: "How do I unlock Legendary?"
     since: "1.7"
     answer: |
-      <p>Legendary is the fourth difficulty. It opens on a battle once you have won that battle on Elite. It adds no extra star; a win earns more XP and a laurel on the battle's pin.</p>
+      <p>Legendary is the fourth difficulty. It opens on a battle once you have won that battle on Elite. It adds no extra star; a win earns more XP, a gold check on the battle's pin and a laurel beside the battle's year when you select it.</p>
 
   - id: unlock-phorlips
     question: "How do I unlock Captain Tyler Phorlips?"
