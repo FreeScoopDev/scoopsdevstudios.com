@@ -14,6 +14,16 @@
 # for any question the release adds, so its "New in" marker links here.
 
 releases:
+  - version: "1.2.0"
+    date: "2026-12-15"
+    headline: "Sound, music and boss moments"
+    notes:
+      - "Recorded sound effects throughout, and music that changes with the region, for region bosses and on defend levels."
+      - "Music and Sounds volume sliders in Settings replace the on/off switches."
+      - "Each boss is announced by name, and its defeat plays out in slow motion."
+      - "A run pauses itself when you leave the app."
+      - "Smoother difficulty: level 2 is easier, finales and defend levels are tougher. Motorbikes now charge, and crates and barrels stop enemy shots."
+      - "Rate Frontline Rush from Settings, and find Via Belli: Battles of History there too."
   - version: "1.1.0"
     date: "2026-12-03"
     headline: "Game Center"
