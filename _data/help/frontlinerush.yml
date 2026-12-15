@@ -55,10 +55,16 @@ questions:
     answer: |
       <p>Frontline Rush has achievements and leaderboards for the Long March and your total stars, using Apple's Game Center. Sign in to Game Center in your iPhone's Settings to see them. Progress you made before signing in counts as soon as you do. In the game, open Settings and tap <strong>Game Center</strong>.</p>
 
+  - id: volume
+    question: "How do I change the music and sound volume?"
+    since: "1.2.0"
+    answer: |
+      <p>Open Settings and drag the <strong>Music</strong> or <strong>Sounds</strong> slider, or tap anywhere along it. Each one goes from 0% to 100% in steps of 10, and 0% turns it off. If you had music or sound switched off before this update, its slider starts at 0%.</p>
+
   - id: accessibility
     question: "Is the game accessible?"
     answer: |
-      <p>Settings has a Reduce Motion switch, which starts on when your iPhone's own Reduce Motion is on, and switches for sound, music and haptics. Gates show good or bad by their shape and sign as well as their color, and buttons have VoiceOver labels.</p>
+      <p>Settings has a Reduce Motion switch, which starts on when your iPhone's own Reduce Motion is on, a Haptics switch, and Music and Sounds volume sliders that go down to 0%. Gates show good or bad by their shape and sign as well as their color, and buttons and sliders have VoiceOver labels.</p>
 
   - id: report-a-bug
     question: "How do I report a bug?"
