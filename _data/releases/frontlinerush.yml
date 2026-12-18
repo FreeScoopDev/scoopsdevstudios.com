@@ -14,6 +14,16 @@
 # for any question the release adds, so its "New in" marker links here.
 
 releases:
+  - version: "1.3.0"
+    date: "2026-12-18"
+    headline: "Daily run, Veteran, and Honours"
+    notes:
+      - "Daily run: one three-stage run a day, the same for everyone, with a new twist each day. Play as often as you like; your best score of the day counts, on a daily Game Center leaderboard."
+      - "Veteran: win the campaign to play it again, with a tougher rule in each region and its own stars."
+      - "Two bonus goals on every level. Each pays coins the first time you meet it and adds a medal to the level list."
+      - "Rescues: knock out the guards to free a captured squad, and it joins yours."
+      - "Honours: your stars and medals unlock upgrade levels 4 and 5, Base Towers level 6, four new cards, and a loadout pick on levels you replay."
+      - "The Long March has its own row on the level list, shared with the Daily run."
   - version: "1.2.0"
     date: "2026-12-15"
     headline: "Sound, music and boss moments"
