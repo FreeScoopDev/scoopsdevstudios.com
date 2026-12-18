@@ -26,12 +26,12 @@ topics:
 
   - id: game-center
     label: "Game Center, achievements or leaderboards"
-    faqs: [achievements]
+    faqs: [achievements, daily-run]
     ask: "What you expected to see in Game Center, and what you see:"
 
   - id: playing
     label: "How to play"
-    faqs: [how-to-play, stars-and-coins]
+    faqs: [how-to-play, stars-and-coins, goals-and-honours]
     ask: "Your question about the game:"
 
   - id: bug

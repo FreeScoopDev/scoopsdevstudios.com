@@ -27,12 +27,42 @@ questions:
   - id: unlock-levels
     question: "How do I unlock more levels?"
     answer: |
-      <p>Each level unlocks when you win the one before it. The Long March opens once you win level 20.</p>
+      <p>Each level unlocks when you win the one before it. The Long March and the Daily run open once you win level 20. Veteran opens when you have won every campaign level.</p>
 
   - id: stars-and-coins
     question: "How do stars and coins work?"
     answer: |
-      <p>A win earns one to three stars, depending on how much of your squad is still standing at the end. Every level pays coins, even a loss. Spend them in <strong>Upgrades</strong> on permanent upgrades for each class and on guns for your base.</p>
+      <p>A win earns one to three stars, depending on how much of your squad is still standing at the end. Every level pays coins, even a loss. Spend them in <strong>Upgrades</strong> on permanent upgrades for each class and on guns for your base. The top upgrade levels also need Honours, which come from your stars and goal medals: see <a href="#goals-and-honours">How do goals, medals, and Honours work?</a></p>
+
+  - id: goals-and-honours
+    question: "How do goals, medals, and Honours work?"
+    since: "1.3.0"
+    answer: |
+      <p>Every campaign level has two bonus goals, listed under <strong>Goals</strong> on its briefing and again on the card at the end of a win. A goal only counts when you win the level. The first time you meet a goal, you get 50 coins and a medal, which shows on the level list.</p>
+      <p>Every star and every medal is one Honour. On the level list, tap <strong>Honours</strong> to see your total and what each milestone unlocks: upgrade levels 4 and 5 for every class upgrade, level 6 for Base Towers, four new cards (Steady Aim, Salvage, Covering Fire, and Last Stand), and a loadout pick. Once you unlock something, it is yours for good.</p>
+      <p>With a loadout pick, the briefing of a level you have already won shows a <strong>Loadout</strong> row. Choose a specialist there to start the level with. A later milestone lets you choose two.</p>
+
+  - id: rescues
+    question: "How do I rescue a captured squad?"
+    since: "1.3.0"
+    answer: |
+      <p>On some levels a captured squad waits on the road behind a row of guards. A "Rescue ahead!" banner warns you just before it comes into view. Knock out every guard to free the squad, and its riflemen join yours. Your fire can't hurt the captives. Running into a guard deals with it too, but costs you soldiers as usual.</p>
+      <p>The rescue is lost for that run if a guard gets past your squad ("Guard got away!") or the captives leave the screen while a guard is still standing ("Too late!").</p>
+
+  - id: daily-run
+    question: "What is the Daily run?"
+    since: "1.3.0"
+    answer: |
+      <p>The Daily run is one short run a day, the same for every player. It opens with the Long March, once you win level 20. On the level list, tap <strong>Daily run</strong> to see today's twist, your best score today, and the time until the next run, then tap <strong>Play</strong>.</p>
+      <p>A run is three stages, and the last one ends in a boss. Everyone plays with the same kit: your upgrades and loadout pick are left out, and every card can come up. Play as often as you like; your best score of the day counts. Finishing all three stages pays 150 coins, once a day. A new run starts every day at 00:00 UTC.</p>
+      <p>If you are signed in to Game Center, your best score goes to that day's leaderboard. Tap <strong>Leaderboard</strong> on the Daily run card to see it.</p>
+
+  - id: veteran
+    question: "What is the Veteran campaign?"
+    since: "1.3.0"
+    answer: |
+      <p>Veteran is the whole campaign again, tougher. It opens when you have won every campaign level, defend levels included. On the level list, use the <strong>Campaign</strong> and <strong>Veteran</strong> switch to change between the two.</p>
+      <p>Each region has one Veteran rule, such as tougher enemies, bigger waves, or a smaller starting squad. The rule is shown on the region's card and on each level's briefing. Veteran levels open in order, and Veteran keeps its own stars, shown as chevrons, apart from your campaign stars. Your upgrades still apply in Veteran. Your first Veteran win on each level pays 100 coins. Veteran levels have no goals or medals.</p>
 
   - id: price
     question: "What does it cost?"
@@ -53,7 +83,7 @@ questions:
     question: "How do achievements and leaderboards work?"
     since: "1.1.0"
     answer: |
-      <p>Frontline Rush has achievements and leaderboards for the Long March and your total stars, using Apple's Game Center. Sign in to Game Center in your iPhone's Settings to see them. Progress you made before signing in counts as soon as you do. In the game, open Settings and tap <strong>Game Center</strong>.</p>
+      <p>Frontline Rush has achievements, and leaderboards for the Long March, your total stars, and the Daily run, using Apple's Game Center. Sign in to Game Center in your iPhone's Settings to see them. Progress you made before signing in counts as soon as you do. In the game, open Settings and tap <strong>Game Center</strong> to see your achievements. The Daily run has a new leaderboard every day: tap <strong>Leaderboard</strong> on the Daily run card to open it.</p>
 
   - id: volume
     question: "How do I change the music and sound volume?"
