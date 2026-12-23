@@ -344,6 +344,13 @@ a:hover { text-decoration-thickness: 2px; }
 .campaign-list { padding-left: 1.15rem; margin: 1rem 0; color: var(--ink-soft); }
 .campaign-list li + li { margin-top: .45rem; }
 
+/* Gameplay video on a game page. Never plays by itself; the poster shows until then. */
+.game-content .game-video { margin: 0; }
+.game-video video { display: block; width: 100%; height: auto; border: 1px solid var(--line); border-radius: .7rem; background: var(--art); }
+.game-video figcaption { margin-top: .5rem; color: var(--muted); font-size: .9rem; }
+.game-video-wide { max-width: 60rem; }
+.about-layout { display: grid; grid-template-columns: 1fr minmax(0, 17rem); align-items: start; gap: 1.5rem clamp(2rem, 6vw, 5rem); }
+
 footer { text-align: center; padding: 2rem 1rem; border-top: 1px solid var(--line); color: var(--muted); font-size: .875rem; }
 footer p + p { margin-top: .5rem; }
 
@@ -429,7 +436,8 @@ a.faq-new:hover, a.faq-new:focus-visible { text-decoration: underline; }
 @media (max-width: 47.5rem) {
     .studio-hero { grid-template-columns: 1.4fr 1fr; gap: 1rem; }
     .studio-art { min-height: 12.5rem; }
-    .game-hero, .campaign-layout { grid-template-columns: 1fr; }
+    .game-hero, .campaign-layout, .about-layout { grid-template-columns: 1fr; }
+    .about-layout .game-video { width: min(100%, 17rem); margin-inline: auto; }
     .game-cover { max-width: 38rem; }
     .game-content .apps-five { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     .apps-five .app, .apps-five .app:nth-child(n+4) { grid-column: auto; }
