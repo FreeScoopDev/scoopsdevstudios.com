@@ -36,7 +36,30 @@ questions:
     question: "How do I unlock Legendary?"
     since: "1.7"
     answer: |
-      <p>Legendary is the fourth difficulty. It opens on a battle once you have won that battle on Elite. It adds no extra star; a win earns more XP, a gold check on the battle's pin and a laurel beside the battle's year when you select it.</p>
+      <p>Legendary is the fourth difficulty. It opens on a battle once you have won that battle on Elite. It adds no extra star; a win earns more XP, a gold check on the battle's pin, and a laurel after the battle's stars when you select it.</p>
+
+  - id: campaign-map-lines
+    question: "What do the lines on the campaign map show?"
+    since: "1.10"
+    answer: |
+      <p>Select a battle on the campaign map and, for most battles, the map shows that battle's moment in the war: the front line and the advances around it, each with its date, traced from the West Point atlas maps. The battle's card gives the month, the place, and one sentence about what happened.</p>
+      <ul>
+          <li>A dashed line is a front line. Fine diagonal lines beside it mark the ground held behind that front, on the side the advance came from.</li>
+          <li>An arrow is an advance.</li>
+          <li>A dotted line is your own campaign, from battle to battle.</li>
+      </ul>
+      <p>Where the map's title card has room, a key under its title names them: <strong>Your campaign</strong>, <strong>Front line</strong>, and <strong>Advance</strong>.</p>
+      <p>For a closer look, tap the round magnifier button in a corner of the map. The close-up shows all of that battle's lines, their dates, and the places they name. Tap the button again to go back to the whole front. On a phone some lines sit under the selected pin and its card, so the close-up is the place to see them.</p>
+      <p>In the close-up of the Maginot Line, Dunkirk, Normandy, Arnhem, Bastogne, Moscow, and Kohima, small wooden blocks show roughly where the armies stood: green for your side and gray for the other. Where there is room, the title card marks them <strong>Your forces</strong> and <strong>Opposing forces</strong>. Some devices show more blocks than others, because a block that would hide a name, a date, or the battle's pin is left out.</p>
+
+  - id: campaign-map-years
+    question: "How do I step through the years on the campaign map?"
+    since: "1.10"
+    answer: |
+      <p>With a battle selected, tap the round calendar button on the campaign map. The battle's card goes away and two arrows appear, by the map's title card where there is room: the left arrow goes to an earlier date and the right arrow to a later one. VoiceOver calls them Earlier and Later.</p>
+      <p>Each tap moves the map to another date in the war. That time's front lines and advances are drawn in, the title card shows the date, and the battles of other dates fade. Go on past the last date to see all the years together again.</p>
+      <p>Tap any pin, faded or not, or a battle's name, to select that battle and bring its card back.</p>
+      <p>If a map shows no calendar button, tap an open part of the map, or the tab of the map you are on: either one puts the card away and brings up the arrows.</p>
 
   - id: unlock-phorlips
     question: "How do I unlock Captain Tyler Phorlips?"
@@ -49,6 +72,14 @@ questions:
     since: "1.6"
     answer: |
       <p>Once you have won a battle, its briefing shows a <strong>Last Stand</strong> switch. A Last Stand plays that battle's map with waves that never stop, and your score is the waves you survive. It has its own ranks and HQ banners, which you can see from the Generals screen. The free side battles have no Last Stand.</p>
+
+  - id: naval-shelling
+    question: "How does the naval shelling at Westerplatte work?"
+    since: "1.10"
+    answer: |
+      <p>At Westerplatte, ships offshore shell the map on every difficulty. Before each shelling, a strip of the map is marked and a warning is called. Then the shells land along the strip, one after another.</p>
+      <p>A shell stuns the towers near it for a few seconds and hurts your hero if the hero is standing there. It does not destroy your towers or damage your HQ. When you hear the warning, walk your hero out of the marked strip.</p>
+      <p>The shelling is milder on Recruit. In Westerplatte's Last Stand it is on from the first wave.</p>
 
   - id: restart-or-leave-battle
     question: "Can I restart or leave a battle?"
@@ -65,7 +96,7 @@ questions:
   - id: battles-pack
     question: "What does the battles pack include?"
     answer: |
-      <p>The Additional WWII Battles pack is an optional one-time purchase. It unlocks Guadalcanal, Arnhem, Stalingrad, Tobruk and Kohima, and the generals Sully "Tiempo" Sullivan and Stieghin Delaney. It is not a subscription, and the game has no ads. The App Store shows the price in your currency.</p>
+      <p>The Additional WWII Battles pack is an optional one-time purchase. It unlocks Guadalcanal, Arnhem, Stalingrad, Tobruk, Kohima, and Westerplatte, and the generals Sully "Tiempo" Sullivan and Stieghin Delaney. Westerplatte joined the pack in version 1.10: if you already own the pack, it is yours at no extra cost, and it opens once you have won Berlin. It is not a subscription, and the game has no ads. The App Store shows the price in your currency.</p>
 
   - id: restore-purchase
     question: "How do I restore my purchase?"
@@ -76,6 +107,13 @@ questions:
     question: "Can my family play the pack?"
     answer: |
       <p>Yes. The pack works with Family Sharing, so members of your Family Sharing group get it on their own devices.</p>
+
+  - id: field-guide
+    question: "What is the Field Guide?"
+    since: "1.10"
+    answer: |
+      <p>The Field Guide is an illustrated picture of a battle's history, with numbered pins. Tap a pin to read a short card about what happened there. Open it with <strong>Field Guide</strong> on the battle's card on the campaign map or in its briefing, or with <strong>Learn more</strong> after the battle.</p>
+      <p>The Maginot Line, Malta, Normandy, Bastogne, Berlin, First El Alamein, and Milne Bay each have one, and they are free. The first time you read every pin in a picture, you earn bonus XP and a Game Center achievement, such as A Line in the Sand for First El Alamein.</p>
 
   - id: achievements
     question: "How do achievements work?"

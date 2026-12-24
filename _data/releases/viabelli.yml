@@ -16,6 +16,17 @@
 # version that did not reach the App Store (1.1, 1.3 and 1.5 never did).
 
 releases:
+  - version: "1.10"
+    date: "2026-12-24"
+    headline: "A new battle, Westerplatte, and a campaign map that tells the story of the war"
+    notes:
+      - "A new battle in the Additional WWII Battles pack: Westerplatte, September 1939. Hold the depot on its peninsula for a week while ships offshore shell a marked strip of the map. If you own the pack, it is yours at no extra cost, and it opens after Berlin. It has its own Last Stand and its own leaderboard in Game Center."
+      - "Two new Field Guide pictures, for First El Alamein and Milne Bay, each with its own achievement."
+      - "Select a battle on the campaign map to see its moment in the war: the front line, the advances around it, and the ground held behind the front. The battle's card now says when and where the battle happened, and what it was."
+      - "Tap the magnifier on the map to see a battle up close, with its lines, dates, and places. Several battles also show where the armies stood, as small wooden blocks. Tap the calendar button, then the arrows, to watch each front move from 1939 to 1945."
+      - "A new app icon: the HQ bunker on a war-room map table."
+      - "After some wins, the game may ask for a rating with Apple's own prompt."
+
   - version: "1.9"
     date: "2026-12-09"
     headline: "A quieter campaign map"
