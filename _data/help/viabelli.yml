@@ -52,6 +52,21 @@ questions:
       <p>For a closer look, tap the round magnifier button in a corner of the map. The close-up shows all of that battle's lines, their dates, and the places they name. Tap the button again to go back to the whole front. On a phone some lines sit under the selected pin and its card, so the close-up is the place to see them.</p>
       <p>In the close-up of the Maginot Line, Dunkirk, Normandy, Arnhem, Bastogne, Moscow, and Kohima, small wooden blocks show roughly where the armies stood: green for your side and gray for the other. Where there is room, the title card marks them <strong>Your forces</strong> and <strong>Opposing forces</strong>. Some devices show more blocks than others, because a block that would hide a name, a date, or the battle's pin is left out.</p>
 
+  - id: map-pin-marks
+    question: "What do the marks on the map pins mean?"
+    since: "1.9"
+    answer: |
+      <p>Each pin on the campaign map shows its battle's state inside the pin:</p>
+      <ul>
+          <li>A dark rim and a check: you have won this battle.</li>
+          <li>A gold check and a thin gold line inside the rim: you have won it on Legendary.</li>
+          <li>A gold rim: your next battle.</li>
+          <li>A lock: the battle is locked. Tap the pin to see which battle opens it.</li>
+          <li>A gold lock: the battle is in the Additional WWII Battles pack, which you don't own.</li>
+          <li>No mark: the battle is open to play.</li>
+      </ul>
+      <p>Pins are small until you tap one. The pin you select grows to full size and shows the battle's name, and your next battle shows its name too. A gold dot on a map's tab means your next battle is on that map.</p>
+
   - id: campaign-map-years
     question: "How do I step through the years on the campaign map?"
     since: "1.10"
