@@ -31,7 +31,7 @@ topics:
 
   - id: game-center
     label: "Game Center, achievements or leaderboards"
-    faqs: [achievements]
+    faqs: [achievements, field-guide]
     ask: "What you expected to see in Game Center, and what you see:"
 
   - id: bug
