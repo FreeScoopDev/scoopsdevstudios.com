@@ -27,7 +27,7 @@ questions:
   - id: unlock-levels
     question: "How do I unlock more levels?"
     answer: |
-      <p>Each level unlocks when you win the one before it. The Long March and the Daily run open once you win level 20. Veteran opens when you have won every campaign level.</p>
+      <p>Each level unlocks when you win the one before it. The Long March and the Daily run open once you win level 20. Veteran opens when you have won every level up to level 35.</p>
 
   - id: stars-and-coins
     question: "How do stars and coins work?"
@@ -49,6 +49,26 @@ questions:
       <p>On some levels a captured squad waits on the road behind a row of guards. A "Rescue ahead!" banner warns you just before it comes into view. Knock out every guard to free the squad, and its riflemen join yours. Your fire can't hurt the captives. Running into a guard deals with it too, but costs you soldiers as usual.</p>
       <p>The rescue is lost for that run if a guard gets past your squad ("Guard got away!") or the captives leave the screen while a guard is still standing ("Too late!").</p>
 
+  - id: night-raid
+    question: "What is Night Raid?"
+    since: "1.4.0"
+    answer: |
+      <p>Night Raid is the region after the Bridge: levels 36 to 40 and the defend level Lantern Hold, all fought in the dark. It opens when you win level 35.</p>
+      <p>Searchlights sweep the road. If your squad stays in a beam for about a second, it is spotted and a mortar shell is aimed at where you stand, so step out of the ring. Stay out of the beams, or shoot out the lamps. Flare planes drop flares whose glow gives you away in the same way. Snipers stop ahead and aim down a red line: step off it, then shoot them.</p>
+      <p>The Watchtower waits at the end of level 40. Shoot out both of its lamps and its guns go quiet until a lamp comes back on.</p>
+
+  - id: night-cards
+    question: "What do Blackout, Tracer Rounds, Night Watch, and Lights Out do?"
+    since: "1.4.0"
+    answer: |
+      <p>They are cards you can be offered during a level. Like the other cards, each gets stronger from level I to III.</p>
+      <ul>
+          <li><strong>Blackout:</strong> searchlights and flares take longer to spot your squad. It is offered only on night levels.</li>
+          <li><strong>Tracer Rounds:</strong> rifles do more damage to forts, such as bunkers and lamp towers.</li>
+          <li><strong>Night Watch:</strong> a sniper's red line warns you for longer before the shot.</li>
+          <li><strong>Lights Out:</strong> knocking out a fort brings back lost soldiers. Bosses don't count.</li>
+      </ul>
+
   - id: daily-run
     question: "What is the Daily run?"
     since: "1.3.0"
@@ -61,7 +81,7 @@ questions:
     question: "What is the Veteran campaign?"
     since: "1.3.0"
     answer: |
-      <p>Veteran is the whole campaign again, tougher. It opens when you have won every campaign level, defend levels included. On the level list, use the <strong>Campaign</strong> and <strong>Veteran</strong> switch to change between the two.</p>
+      <p>Veteran is the whole campaign again, tougher. It opens when you have won every level up to level 35, defend levels included. On the level list, use the <strong>Campaign</strong> and <strong>Veteran</strong> switch to change between the two.</p>
       <p>Each region has one Veteran rule, such as tougher enemies, bigger waves, or a smaller starting squad. The rule is shown on the region's card and on each level's briefing. Veteran levels open in order, and Veteran keeps its own stars, shown as chevrons, apart from your campaign stars. Your upgrades still apply in Veteran. Your first Veteran win on each level pays 100 coins. Veteran levels have no goals or medals.</p>
 
   - id: price

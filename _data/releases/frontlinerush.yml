@@ -14,6 +14,17 @@
 # for any question the release adds, so its "New in" marker links here.
 
 releases:
+  - version: "1.4.0"
+    date: "2026-12-29"
+    headline: "Night Raid"
+    notes:
+      - "Night Raid: a new region after the Bridge, fought in the dark. Play levels 36 to 40 and the defend level Lantern Hold, dodge searchlights, snipers, and flares, and take on the Watchtower."
+      - "Four new cards: Blackout (night levels only), Tracer Rounds, Night Watch, and Lights Out."
+      - "Veteran now opens once you have won every level up to level 35, and it includes Night Raid, with a rule of its own."
+      - "A new Game Center achievement, The Watchtower, for winning level 40."
+      - "A new app icon."
+      - "After some wins, the game may ask for a rating with Apple's own prompt."
+
   - version: "1.3.0"
     date: "2026-12-18"
     headline: "Daily run, Veteran, and Honours"
